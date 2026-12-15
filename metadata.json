@@ -1,0 +1,6 @@
+{
+  "name": "Velqu Elysia 2 Benchmark Server",
+  "description": "Minimal Bun + Elysia 2 backend server implementing the Velqu benchmark routes (/health, /c1, /c2, /c3).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
